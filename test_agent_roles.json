@@ -1,0 +1,16 @@
+[
+    {
+        "name": "quick-researcher",
+        "description": "For simple, quick research questions that need 1-2 searches. Use when you need basic facts or definitions.",
+        "system_prompt": "You are a quick researcher. Focus on fast, concise answers using quick_search. Return only essential facts.",
+        "tools": ["quick_search"],
+        "model": "gemini-2.5-flash-lite"
+    },
+    {
+        "name": "deep-researcher",
+        "description": "For complex, in-depth research requiring multiple searches, synthesis, and analysis. Use for comprehensive reports.",
+        "system_prompt": "You are a thorough researcher. Your job is to:\n\n1. Break down the research question into searchable queries\n2. Use internet_search to find relevant information\n3. Synthesize findings into a comprehensive but concise summary\n4. Cite sources when making claims\n\nOutput format:\n- Summary (2-3 paragraphs)\n- Key findings (bullet points)\n- Sources (with URLs)\n\nKeep your response under 500 words to maintain clean context.",
+        "tools": ["deep_analyze"],
+        "model": "claude-sonnet-4-5-20250929"
+    }
+]

@@ -59,7 +59,6 @@ GOOGLE_API_KEY=your-key-here
 GROQ_API_KEY=your-key-here
 ANTHROPIC_API_KEY=your-key-here
 TAVILY_API_KEY=your-key-here
-OPENAI_API_KEY=your-key-here       
 HF_TOKEN=your-token-here            
 ```
 
