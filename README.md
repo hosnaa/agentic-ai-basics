@@ -119,9 +119,3 @@ Found a bug or want to add a tutorial? PRs welcome! Keep the same style:
 - Functions with docstrings (not narrating comments)
 - `if __name__ == "__main__":` guard
 - Section headers with `# ====` separators
-
----
-
-## 📄 License
-
-MIT — use freely, learn freely.
